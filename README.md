@@ -6,6 +6,8 @@
 
 <p align="center"><img src="images/promo.gif" width="300" alt="Qlean walkthrough"></p>
 
+**[Live demo](https://qlean.my.id)**
+
 ## Overview
 
 Qlean is a Flutter app backed by Supabase. A single app serves four roles, each with its own dashboard. Customers book a service, choose a pickup slot and pay. Drivers accept pickups and update order status. Partners manage their queue and earnings, and admins watch the whole platform.
