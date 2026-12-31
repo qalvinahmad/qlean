@@ -39,8 +39,15 @@ Flutter · Dart · Provider · Supabase (Auth, Postgres) · Mapbox Maps SDK · F
 
 Platforms: Android, iOS and web.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in a private repository. This repository is a public showcase only.
 
 © 2026 Alvin Ahmad. All rights reserved.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
